@@ -445,6 +445,12 @@
       "description": "Tess is trying to move some specific products. Got any Bright Dust?"
     }
   },
+  "push-notification-event-daily-vendor-eververse": {
+    "displayProperties": {
+      "name": "Eververse Wishlist",
+      "description": "Tess's Bright Dust stock changes daily. Pick the items you're after, or anything you're missing, and hear about it the day they're on sale."
+    }
+  },
   "push-notification-event-this-week-at-bungie": {
     "displayProperties": {
       "name": "This Week at Bungie",
