@@ -427,6 +427,12 @@
       "description": "A peddler of strange curios, Xûr's motives are not his own. He bows to his distant masters, the Nine."
     }
   },
+  "push-notification-event-weekly-vendor-xur-catalysts": {
+    "displayProperties": {
+      "name": "Xûr Catalysts",
+      "description": "Each weekend Xûr's Strange Gear Offers include a handful of exotic catalysts. Hear about all of them, or only the ones you're after."
+    }
+  },
   "push-notification-event-daily-vendor-banshee44": {
     "displayProperties": {
       "name": "Banshee-44 Legendaries",
