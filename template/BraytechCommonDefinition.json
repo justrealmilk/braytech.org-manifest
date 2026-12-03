@@ -430,7 +430,7 @@
   "push-notification-event-weekly-vendor-xur-catalysts": {
     "displayProperties": {
       "name": "Xûr Catalysts",
-      "description": "Each weekend Xûr's Strange Gear Offers include a handful of exotic catalysts. Hear about all of them, or only the ones you're after."
+      "description": "Each weekend Xûr's Strange Gear Offers include a handful of exotic catalysts. Hear about all of them, or only the ones you're after.\n\n_Uncollected_ is unavailable due to API restrictions."
     }
   },
   "push-notification-event-daily-vendor-banshee44": {
