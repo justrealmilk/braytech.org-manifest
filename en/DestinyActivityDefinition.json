@@ -110,6 +110,7 @@
     "pgcrImageLocal": "/static/images/screenshots/activity/raid_vow.jpg"
   },
   "2906950631": {
+    "pgcrImage": "/img/destiny_content/pgcr/raid_nemesis.jpg",
     "pgcrImageLocal": "/static/images/screenshots/activity/raid_vow.jpg"
   },
   "4156879541": {
@@ -531,5 +532,83 @@
   },
   "4168847432": {
     "activityTypeHash": 1728319841
+  },
+  "43862588": {
+    "pgcrImage": "/img/destiny_content/pgcr/pantheon_morgeth.jpg"
+  },
+  "206811036": {
+    "pgcrImage": "/img/destiny_content/pgcr/pantheon_insurrection_prime_revolutionary.jpg"
+  },
+  "3975235718": {
+    "pgcrImage": "/img/destiny_content/pgcr/pantheon_encore.jpg"
+  },
+  "145874766": {
+    "pgcrImage": "/img/destiny_content/pgcr/pantheon_encore.jpg"
+  },
+  "153253948": {
+    "pgcrImage": "/img/destiny_content/pgcr/pantheon_calus.jpg"
+  },
+  "4169648182": {
+    "pgcrImage": "/img/destiny_content/pgcr/pantheon_golgoroth.jpg"
+  },
+  "1801496203": {
+    "pgcrImage": "/img/destiny_content/pgcr/dungeon_spire_of_the_watcher.jpg"
+  },
+  "2883193556": {
+    "pgcrImage": "/img/destiny_content/pgcr/exotic_seize.jpg"
+  },
+  "2258770894": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_19_exotic_mission.jpg"
+  },
+  "1645244833": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_20_battleground_exeter.jpg"
+  },
+  "2500578747": {
+    "pgcrImage": "/img/destiny_content/pgcr/cabals_watch.jpg"
+  },
+  "3656747069": {
+    "pgcrImage": "/img/destiny_content/pgcr/strike_pandora.jpg"
+  },
+  "4089129430": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_19_battleground_luna.jpg"
+  },
+  "1561490698": {
+    "pgcrImage": "/img/destiny_content/pgcr/strike_the_arms_dealer.jpg"
+  },
+  "1026239567": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_14_override_europa.jpg"
+  },
+  "1644254322": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_14_override_europa.jpg"
+  },
+  "3907305499": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_14_override_last_city.jpg"
+  },
+  "2573597190": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_14_override_last_city.jpg"
+  },
+  "3251791982": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_14_override_tangled_shore.jpg"
+  },
+  "4230843715": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_14_override_tangled_shore.jpg"
+  },
+  "3595613735": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_14_override_moon.jpg"
+  },
+  "650473962": {
+    "pgcrImage": "/img/destiny_content/pgcr/season_14_override_moon.jpg"
+  },
+  "3451118946": {
+    "pgcrImage": "/img/destiny_content/pgcr/patrol_edz.jpg"
+  },
+  "2578924608": {
+    "pgcrImage": "/img/destiny_content/pgcr/nessus_battleground_behemoth.jpg"
+  },
+  "1477356389": {
+    "pgcrImage": "/img/destiny_content/pgcr/lawless_frontier_mars.jpg"
+  },
+  "4140517944": {
+    "pgcrImage": "/img/destiny_content/pgcr/lawless_frontier_mars.jpg"
   }
 }
